@@ -4,6 +4,8 @@ An MCP (Model Context Protocol) server that provides Claude with tools to intera
 
 **Note**: This is an experimental project by Geotab's Felipe Hoffa (https://www.linkedin.com/in/hoffa). No official support is provided, but we welcome your feedback through GitHub issues.
 
+> **Looking for the official, zero-setup option?** Geotab now ships an **official MCP Connector** (live since June 2026) that plugs your live MyGeotab data and Geotab Ace straight into ChatGPT, Claude, and Copilot — no code, no hosting, no `.env` file. See the [Official MCP Connector guide](https://github.com/fhoffa/geotab-vibe-guide/blob/main/guides/OFFICIAL_MCP_CONNECTOR.md) or the official page at [geotab.com/geotab-mcp-connector](https://www.geotab.com/geotab-mcp-connector/). **This repo remains useful** as an unofficial, ACE-only reference implementation for anyone who wants to build their own MCP server (custom tools, local DuckDB caching, multi-account queries).
+
 ## Features
 
 - **Multi-Account Support**: Connect to multiple Geotab databases simultaneously
@@ -414,7 +416,8 @@ For issues with:
 
 ## Further Documentation
 
-For a comprehensive guide on building custom MCP servers for Geotab, see the [Custom MCP Guide](https://github.com/fhoffa/geotab-vibe-guide/blob/main/guides/CUSTOM_MCP_GUIDE.md).
+- **[Official MCP Connector guide](https://github.com/fhoffa/geotab-vibe-guide/blob/main/guides/OFFICIAL_MCP_CONNECTOR.md)** — the preferred, zero-setup path for most users.
+- **[Custom MCP Guide](https://github.com/fhoffa/geotab-vibe-guide/blob/main/guides/CUSTOM_MCP_GUIDE.md)** — a comprehensive guide on building custom (unofficial) MCP servers for Geotab, starting from this repo.
 
 ## Version Information
 
